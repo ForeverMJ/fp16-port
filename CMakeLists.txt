@@ -1,0 +1,23 @@
+cmake_minimum_required(VERSION 3.16)
+project(fp16_port LANGUAGES C)
+find_program(CARGO_EXECUTABLE cargo REQUIRED)
+set(archive "${CMAKE_CURRENT_BINARY_DIR}/cargo/release/${CMAKE_STATIC_LIBRARY_PREFIX}fp16_port${CMAKE_STATIC_LIBRARY_SUFFIX}")
+file(GLOB rust_sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/*.rs")
+add_custom_command(OUTPUT "${archive}"
+  COMMAND "${CARGO_EXECUTABLE}" build --manifest-path "${CMAKE_CURRENT_SOURCE_DIR}/Cargo.toml"
+          --target-dir "${CMAKE_CURRENT_BINARY_DIR}/cargo" --release --locked
+  DEPENDS ${rust_sources} Cargo.toml Cargo.lock VERBATIM)
+add_custom_target(fp16_port_build ALL DEPENDS "${archive}")
+add_library(fp16 INTERFACE)
+add_dependencies(fp16 fp16_port_build)
+target_include_directories(fp16 INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/include")
+target_link_libraries(fp16 INTERFACE "${archive}" ${CMAKE_DL_LIBS})
+if(UNIX)
+  find_package(Threads REQUIRED)
+  target_link_libraries(fp16 INTERFACE Threads::Threads m)
+endif()
+option(FP16_INSTALL_LIBRARY "Install the FP16 headers and Rust archive" ON)
+if(FP16_INSTALL_LIBRARY)
+install(DIRECTORY include/ DESTINATION include)
+install(FILES "${archive}" DESTINATION lib)
+endif()

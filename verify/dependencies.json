@@ -1,0 +1,30 @@
+{
+  "fp16": [
+    "Maratyszcza/FP16",
+    "782eea126dc5c755827be751a099eb01826175cf"
+  ],
+  "nnpack": [
+    "Maratyszcza/NNPACK",
+    "70a77f485e8b934224f3a79efd8edcd84cd377b8"
+  ],
+  "googletest": [
+    "google/googletest",
+    "f8d7d77c06936315286eb55f8de22cd23c188571"
+  ],
+  "pthreadpool": [
+    "Maratyszcza/pthreadpool",
+    "560c60d342a76076f0557a3946924c6478470044"
+  ],
+  "cpuinfo": [
+    "pytorch/cpuinfo",
+    "0d9e8c783663a96e299a6d9ee5ae5bb5ed96e07a"
+  ],
+  "psimd": [
+    "Maratyszcza/psimd",
+    "072586a71b55b7f8c584153d223e95687148a900"
+  ],
+  "fxdiv": [
+    "Maratyszcza/FXdiv",
+    "63058eff77e11aa15bf531df5dd34395ec3017c8"
+  ]
+}
