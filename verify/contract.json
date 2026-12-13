@@ -1,0 +1,25 @@
+{
+  "upstream": "Maratyszcza/FP16",
+  "pin": "782eea126dc5c755827be751a099eb01826175cf",
+  "functions": [
+    "fp16_alt_from_fp32_value",
+    "fp16_alt_to_fp32_bits",
+    "fp16_alt_to_fp32_value",
+    "fp16_ieee_from_fp32_value",
+    "fp16_ieee_to_fp32_bits",
+    "fp16_ieee_to_fp32_value",
+    "fp32_from_bits",
+    "fp32_to_bits",
+    "fp64_from_bits",
+    "fp64_to_bits"
+  ],
+  "headers": [
+    "fp16.h",
+    "fp16/bitcasts.h",
+    "fp16/fp16.h",
+    "fp16/macros.h"
+  ],
+  "downstream": "Maratyszcza/NNPACK",
+  "nnpack": "70a77f485e8b934224f3a79efd8edcd84cd377b8",
+  "gtest": "f8d7d77c06936315286eb55f8de22cd23c188571"
+}
