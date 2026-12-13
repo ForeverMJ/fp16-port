@@ -1,0 +1,17 @@
+{
+  "rounds": [
+    [
+      {
+        "taskId": "FP16",
+        "passRate": 1,
+        "passed": 1,
+        "total": 1,
+        "produced": [
+          "src/lib.rs"
+        ],
+        "continuationAllowed": false
+      }
+    ]
+  ],
+  "stoppedBecause": "goal"
+}

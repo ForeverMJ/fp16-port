@@ -1,0 +1,18 @@
+{
+  "seed": "a9b063a3f3176b4d37b913195d69220917a483a4",
+  "engine": "518397f17cb5ec217bee6542298226d52d8700e0",
+  "model": "openai/gpt-6.2-sol",
+  "pure": true,
+  "branch": "agent/round1-w0-FP16",
+  "timeoutMs": 600000,
+  "elapsedMs": 127325,
+  "exit": 0,
+  "timedOut": false,
+  "promptSha256": "03997bddee0506480da90e1606eb9fac880ec17e40aa77f0613411ce57ec9dd2",
+  "events": [
+    "step_start",
+    "text",
+    "step_finish"
+  ],
+  "responseSha256": "9fdcd63d30c36873e72c913335a61cef4f0b665abc8949a50458dad9b926d7d5"
+}

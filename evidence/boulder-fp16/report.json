@@ -1,0 +1,95 @@
+{
+  "upstream": "782eea126dc5c755827be751a099eb01826175cf",
+  "rustc": "rustc 1.90.0 (1159e78c4 2025-09-14)",
+  "gcc": "13.3.0",
+  "functions": [
+    "fp16_alt_from_fp32_value",
+    "fp16_alt_to_fp32_bits",
+    "fp16_alt_to_fp32_value",
+    "fp16_ieee_from_fp32_value",
+    "fp16_ieee_to_fp32_bits",
+    "fp16_ieee_to_fp32_value",
+    "fp32_from_bits",
+    "fp32_to_bits",
+    "fp64_from_bits",
+    "fp64_to_bits"
+  ],
+  "bitcasts": {
+    "fp32_from_bits": {
+      "bits": 32,
+      "instructions": [
+        "movd xmm0,edi",
+        "ret"
+      ]
+    },
+    "fp32_to_bits": {
+      "bits": 32,
+      "instructions": [
+        "movd eax,xmm0",
+        "ret"
+      ]
+    },
+    "fp64_from_bits": {
+      "bits": 64,
+      "instructions": [
+        "movq xmm0,rdi",
+        "ret"
+      ]
+    },
+    "fp64_to_bits": {
+      "bits": 64,
+      "instructions": [
+        "movq rax,xmm0",
+        "ret"
+      ]
+    }
+  },
+  "nnpack": {
+    "pin": "70a77f485e8b934224f3a79efd8edcd84cd377b8",
+    "build": "complete scalar backend",
+    "api": "nnp_fully_connected_inference_f16f32",
+    "calls": 64,
+    "outputs": 828,
+    "equal_bytes": 3312,
+    "sha256": "4a146d2b0b49654f8d30c7820a7d96386e64e7b53add1e18bd3b41fb3c214060"
+  },
+  "profiles": {
+    "portable": {
+      "ieee_narrow_inputs": 4294967296,
+      "alt_narrow_inputs": 4294967296,
+      "widen_inputs_per_function": 65536,
+      "widen_functions": 4,
+      "native_rounding_mode_probes": 0,
+      "seconds": 25.443
+    },
+    "native": {
+      "ieee_narrow_inputs": 4294967296,
+      "alt_narrow_inputs": 0,
+      "widen_inputs_per_function": 65536,
+      "widen_functions": 4,
+      "native_rounding_mode_probes": 28,
+      "seconds": 8.464
+    },
+    "intrinsic": {
+      "ieee_narrow_inputs": 4294967296,
+      "alt_narrow_inputs": 0,
+      "widen_inputs_per_function": 65536,
+      "widen_functions": 4,
+      "native_rounding_mode_probes": 28,
+      "seconds": 8.296
+    }
+  },
+  "upstream_tests": {
+    "sources": [
+      "alt-from-fp32-value",
+      "alt-to-fp32-bits",
+      "alt-to-fp32-value",
+      "bitcasts",
+      "ieee-from-fp32-value",
+      "ieee-to-fp32-bits",
+      "ieee-to-fp32-value"
+    ],
+    "passed": 66,
+    "disabled": 0
+  }
+}

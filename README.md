@@ -58,3 +58,7 @@ python3 verify/verify.py --report results.json
 To compare performance, build target `fc_benchmark` in each NNPACK consumer build configured by `verify/nnpack.py` and run the two binaries in alternating order. Each prints nanoseconds per inference and its checksum.
 
 The six isolated OpenCode attempts returned no candidate before their timeouts. Codex implemented the release and ran the independent checks. [Generation record](evidence/generation.json)
+
+## Boulder-generated implementation
+
+A subsequent run began with an empty Rust source tree, using the fixed v0.1.0 integration and verifier. Boulder dispatched pure OpenCode, verified its first complete candidate and merged it. The seed-to-merge diff contains only the generated Rust file. A negative control changing one bit failed verification and the gate restored the original commit. [Generated implementation](https://github.com/ForeverMJ/fp16-port/blob/c44e1c6e788bcc4895e6cc840c36691da7113703/src/lib.rs) · [Run evidence](evidence/boulder-fp16) · [Reproduce](campaign/README.md)

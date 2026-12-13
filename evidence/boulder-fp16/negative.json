@@ -1,0 +1,7 @@
+{
+  "mutation": "invert low bit of fp32_to_bits",
+  "verdict": "blocked",
+  "before": "c44e1c6e788bcc4895e6cc840c36691da7113703",
+  "after": "c44e1c6e788bcc4895e6cc840c36691da7113703",
+  "observedTestFailure": true
+}
