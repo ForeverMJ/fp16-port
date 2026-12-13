@@ -8,3 +8,6 @@ repository = "https://github.com/ForeverMJ/fp16-port"
 
 [lib]
 crate-type = ["rlib","staticlib","cdylib"]
+
+[features]
+native = []

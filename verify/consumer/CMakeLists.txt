@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(nnpack_fp16_swap LANGUAGES C CXX)
+add_subdirectory("${NNPACK_SOURCE_DIR}" nnpack)
+add_executable(inference ../inference.c)
+target_link_libraries(inference PRIVATE nnpack m)
+add_executable(fc_benchmark ../benchmark.c)
+target_link_libraries(fc_benchmark PRIVATE nnpack m)

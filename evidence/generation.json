@@ -1,0 +1,128 @@
+{
+  "alt-1": {
+    "model": "openai/gpt-6.2-sol",
+    "pure": true,
+    "exit": -1,
+    "timeout": true,
+    "strays": 0,
+    "durationMs": 90310,
+    "config": {
+      "model": "openai/gpt-6.2-sol",
+      "plugin": [],
+      "mcp": {},
+      "instructions": [],
+      "share": "disabled",
+      "permission": {
+        "*": "deny"
+      },
+      "enabled_providers": [
+        "openai"
+      ]
+    }
+  },
+  "alt-2": {
+    "model": "openai/gpt-6.2-sol",
+    "pure": true,
+    "exit": -1,
+    "timeout": true,
+    "strays": 0,
+    "durationMs": 90236,
+    "config": {
+      "model": "openai/gpt-6.2-sol",
+      "plugin": [],
+      "mcp": {},
+      "instructions": [],
+      "share": "disabled",
+      "permission": {
+        "*": "deny"
+      },
+      "enabled_providers": [
+        "openai"
+      ]
+    }
+  },
+  "alt-3": {
+    "model": "openai/gpt-6.2-sol",
+    "pure": true,
+    "exit": -1,
+    "timeout": true,
+    "strays": 0,
+    "durationMs": 90293,
+    "config": {
+      "model": "openai/gpt-6.2-sol",
+      "plugin": [],
+      "mcp": {},
+      "instructions": [],
+      "share": "disabled",
+      "permission": {
+        "*": "deny"
+      },
+      "enabled_providers": [
+        "openai"
+      ]
+    }
+  },
+  "ieee-1": {
+    "model": "openai/gpt-6.2-sol",
+    "pure": true,
+    "exit": -1,
+    "timeout": true,
+    "strays": 0,
+    "durationMs": 90374,
+    "config": {
+      "model": "openai/gpt-6.2-sol",
+      "plugin": [],
+      "mcp": {},
+      "instructions": [],
+      "share": "disabled",
+      "permission": {
+        "*": "deny"
+      },
+      "enabled_providers": [
+        "openai"
+      ]
+    }
+  },
+  "ieee-2": {
+    "model": "openai/gpt-6.2-sol",
+    "pure": true,
+    "exit": -1,
+    "timeout": true,
+    "strays": 0,
+    "durationMs": 90275,
+    "config": {
+      "model": "openai/gpt-6.2-sol",
+      "plugin": [],
+      "mcp": {},
+      "instructions": [],
+      "share": "disabled",
+      "permission": {
+        "*": "deny"
+      },
+      "enabled_providers": [
+        "openai"
+      ]
+    }
+  },
+  "ieee-3": {
+    "model": "openai/gpt-6.2-sol",
+    "pure": true,
+    "exit": -1,
+    "timeout": true,
+    "strays": 0,
+    "durationMs": 90593,
+    "config": {
+      "model": "openai/gpt-6.2-sol",
+      "plugin": [],
+      "mcp": {},
+      "instructions": [],
+      "share": "disabled",
+      "permission": {
+        "*": "deny"
+      },
+      "enabled_providers": [
+        "openai"
+      ]
+    }
+  }
+}
